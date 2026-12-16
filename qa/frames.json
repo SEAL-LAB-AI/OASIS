@@ -1,0 +1,11 @@
+{
+  "browser": "158.0.8127.109",
+  "mode": "Chrome headless, single 1920 x 1080 tab, default overview",
+  "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",
+  "width": 1920,
+  "height": 1080,
+  "frames": 217,
+  "durationMs": 3611,
+  "fps": 60.1,
+  "p95ms": 17.9
+}
